@@ -2,7 +2,7 @@
 
 ## Slide trình chiếu
 
-- [Nước hoa Việt Nam](https://github.com/jaynguyen140159/nuoc-hoa-viet-nam) · Kho riêng tư, dành cho người có quyền truy cập.
+- [Nước hoa Việt Nam – xem trình chiếu](https://jaynguyen140159.github.io/nuoc-hoa-viet-nam/) · [Kho dự án](https://github.com/jaynguyen140159/nuoc-hoa-viet-nam)
 
 ## Website & landing page
 
